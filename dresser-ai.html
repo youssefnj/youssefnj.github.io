@@ -1,0 +1,425 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dresser AI — Youssef Najari</title>
+    <meta
+      name="description"
+      content="Dresser AI is a Flutter fashion app with a Django API, a Gemini stylist, wardrobe management, and a Docker deployment prepared for a Hostinger VPS. Built by Youssef Najari."
+    />
+    <meta name="author" content="Youssef Najari" />
+    <meta property="og:title" content="Dresser AI — a personal stylist for the clothes you own" />
+    <meta
+      property="og:description"
+      content="Android app for wardrobe, outfit advice, marketplace, and a fashion hub. Flutter, Django, PostgreSQL, Gemini, Redis, and Nginx."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="./assets/dresser/dresser-home.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,560&family=Lato:wght@400;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="./depth.css" />
+    <link rel="stylesheet" href="./dresser.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "Dresser AI",
+        "applicationCategory": "LifestyleApplication",
+        "operatingSystem": "Android",
+        "description": "Mobile wardrobe and AI styling application with a Django REST API, Gemini stylist, and Docker deployment prepared for a Hostinger VPS.",
+        "author": { "@type": "Person", "name": "Youssef Najari" }
+      }
+    </script>
+  </head>
+  <body class="case-page">
+    <a class="skip" href="#overview">Skip to content</a>
+
+    <header class="sitebar">
+      <div class="sitebar-inner">
+        <a class="site-brand" href="./index.html">
+          <span class="site-mark">YN</span>
+          Youssef Najari
+        </a>
+        <button
+          type="button"
+          class="menu-btn"
+          id="menu-btn"
+          aria-expanded="false"
+          aria-controls="case-nav"
+        >
+          Menu
+        </button>
+        <nav class="site-nav" id="case-nav" aria-label="Case study">
+          <a href="./index.html">Portfolio</a>
+          <a href="#overview">Overview</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#features">Features</a>
+          <a href="#architecture">Architecture</a>
+          <a href="#work">Work</a>
+          <a href="./index.html#contact">Contact</a>
+          <a href="./dresser-ai.html" aria-current="page">Dresser AI</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="case-hero" aria-labelledby="dresser-title">
+        <div class="case-wrap case-hero-grid">
+          <div>
+            <p class="case-kicker">
+              <span aria-hidden="true"></span>
+              Flagship project · 2026 · Android
+            </p>
+            <h1 id="dresser-title">Dresser AI</h1>
+            <p class="headline">A stylist that starts from the clothes you already own.</p>
+            <p class="lede">
+              Dresser AI is a fashion application for keeping a wardrobe, asking for outfit advice, and browsing looks, challenges, and a community. The mobile client is Flutter. The API is Django. Outfit conversation is handled by Gemini when a server key is configured.
+            </p>
+            <div class="case-chips" aria-label="Technologies">
+              <span>Flutter</span>
+              <span>Django REST</span>
+              <span>PostgreSQL</span>
+              <span>Gemini</span>
+              <span>Redis</span>
+              <span>Docker</span>
+              <span>Nginx</span>
+            </div>
+            <p class="case-hero-note">
+              Prepared for Docker deployment on a Hostinger VPS. Public deployment and production HTTPS are not finished, so this page has no live demo.
+            </p>
+          </div>
+          <div class="case-hero-visual">
+            <figure>
+              <button
+                class="device"
+                type="button"
+                aria-label="Enlarge the home screen"
+                data-full="./assets/dresser/dresser-home.jpg"
+                data-alt="Dresser AI home screen with shortcuts, catalogue, and products priced in MAD"
+                data-caption="Home"
+              >
+                <img
+                  src="./assets/dresser/dresser-home.jpg"
+                  width="540"
+                  height="1083"
+                  alt="Dresser AI home screen with shortcuts, catalogue, and products priced in MAD"
+                  fetchpriority="high"
+                />
+              </button>
+              <figcaption class="device-caption">Home — daily styling, catalogue, and saved looks</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="case-section" id="overview">
+        <div class="case-wrap overview-grid">
+          <div>
+            <p class="section-label">Project overview</p>
+            <h2>What it is</h2>
+            <div class="prose">
+              <p>
+                Getting dressed usually means remembering what is in the closet and deciding what works for the day. Dresser AI keeps those clothes in the app and lets a stylist answer from that wardrobe: which pieces to wear, or a full proposed outfit when the closet is empty.
+              </p>
+              <p>
+                Around that conversation, the app includes a home screen, a wardrobe, a marketplace, a Mode hub with progress and challenges, a community feed, and a profile. Advice is generated on the server. The Gemini key never ships inside the phone app.
+              </p>
+            </div>
+          </div>
+          <dl class="fact-list">
+            <div>
+              <dt>Product</dt>
+              <dd>Android fashion app</dd>
+            </div>
+            <div>
+              <dt>Client</dt>
+              <dd>Flutter / Dart</dd>
+            </div>
+            <div>
+              <dt>API</dt>
+              <dd>Django REST Framework</dd>
+            </div>
+            <div>
+              <dt>Data</dt>
+              <dd>PostgreSQL in the prepared stack</dd>
+            </div>
+            <div>
+              <dt>Stylist</dt>
+              <dd>Gemini, with a local fallback</dd>
+            </div>
+            <div>
+              <dt>Status</dt>
+              <dd>Deployment prepared, not public</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="case-section" id="gallery">
+        <div class="case-wrap">
+          <p class="section-label">Application gallery</p>
+          <h2>The interface</h2>
+          <p class="prose">Screens from the Android app. Select a phone to open it larger.</p>
+          <div class="gallery-grid">
+            <figure class="shot">
+              <button class="device" type="button" aria-label="Enlarge the AI Stylist screen" data-full="./assets/dresser/dresser-ai-stylist.jpg" data-alt="AI Stylist chat with occasion chips and a message field" data-caption="AI Stylist">
+                <img src="./assets/dresser/dresser-ai-stylist.jpg" width="540" height="1087" alt="AI Stylist chat with occasion chips and a message field" loading="lazy" />
+              </button>
+              <figcaption>
+                <strong>AI Stylist</strong>
+                <span>Chat, occasion chips, photo and voice controls</span>
+              </figcaption>
+            </figure>
+            <figure class="shot">
+              <button class="device" type="button" aria-label="Enlarge the wardrobe screen" data-full="./assets/dresser/dresser-wardrobe.jpg" data-alt="Wardrobe grid filtered by clothing category" data-caption="Wardrobe">
+                <img src="./assets/dresser/dresser-wardrobe.jpg" width="540" height="1082" alt="Wardrobe grid filtered by clothing category" loading="lazy" />
+              </button>
+              <figcaption>
+                <strong>Wardrobe</strong>
+                <span>Categories, item photos, and add-item</span>
+              </figcaption>
+            </figure>
+            <figure class="shot">
+              <button class="device" type="button" aria-label="Enlarge the marketplace screen" data-full="./assets/dresser/dresser-marketplace.jpg" data-alt="Marketplace grid of outfits with prices in MAD and add to cart" data-caption="Marketplace">
+                <img src="./assets/dresser/dresser-marketplace.jpg" width="720" height="1442" alt="Marketplace grid of outfits with prices in MAD and add to cart" loading="lazy" />
+              </button>
+              <figcaption>
+                <strong>Marketplace</strong>
+                <span>Looks, filters, and a cart</span>
+              </figcaption>
+            </figure>
+            <figure class="shot">
+              <button class="device" type="button" aria-label="Enlarge the Mode hub screen" data-full="./assets/dresser/dresser-mode-hub.jpg" data-alt="Mode Hub with level, XP, coins, challenges, events, missions, and rankings" data-caption="Mode hub">
+                <img src="./assets/dresser/dresser-mode-hub.jpg" width="720" height="1438" alt="Mode Hub with level, XP, coins, challenges, events, missions, and rankings" loading="lazy" />
+              </button>
+              <figcaption>
+                <strong>Mode hub</strong>
+                <span>Level, XP, challenges, missions, rankings</span>
+              </figcaption>
+            </figure>
+            <figure class="shot">
+              <button class="device" type="button" aria-label="Enlarge the community screen" data-full="./assets/dresser/dresser-community.jpg" data-alt="Community feed with a fashion post, like, and comment counts" data-caption="Community">
+                <img src="./assets/dresser/dresser-community.jpg" width="540" height="1086" alt="Community feed with a fashion post, like, and comment counts" loading="lazy" />
+              </button>
+              <figcaption>
+                <strong>Community</strong>
+                <span>Posts, likes, and comments</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="case-section" id="features">
+        <div class="case-wrap">
+          <p class="section-label">Key features</p>
+          <h2>What the application does</h2>
+          <div class="feature-grid">
+            <article class="feature-card">
+              <h3>Gemini stylist</h3>
+              <p>
+                With a server API key, each chat turn is answered by Gemini. The model is asked to reply in the language of the latest message, to cite real wardrobe item ids, and to label a composed outfit as a proposal when those clothes are not already owned. It does not invent a brand, size, or price.
+              </p>
+            </article>
+            <article class="feature-card">
+              <h3>Configured fallback</h3>
+              <p>
+                If the Gemini key is missing, the API still replies with a configured stylist that uses the chat settings: language, style, occasion, budget, colors, and accessories. The welcome on the stylist screenshot is that fallback.
+              </p>
+            </article>
+            <article class="feature-card">
+              <h3>Conversation memory</h3>
+              <p>
+                Chats are stored per user as sessions and messages in the database. The next Gemini call receives the recent turns, up to twelve, so the stylist can follow the same conversation.
+              </p>
+            </article>
+            <article class="feature-card">
+              <h3>Optional style memory</h3>
+              <p>
+                Long-term memory stays off until the user enables it. It can keep stable preferences such as style, color, size, occasion, brand, and constraint. Secrets are rejected, and the user can clear the list.
+              </p>
+            </article>
+            <article class="feature-card">
+              <h3>Wardrobe and photos</h3>
+              <p>
+                Clothes are listed by category, with photos. The stylist can receive an image with a message. Very large uploads are refused before they reach Gemini.
+              </p>
+            </article>
+            <article class="feature-card">
+              <h3>Voice input</h3>
+              <p>
+                The stylist screen can listen with on-device speech recognition and place the transcript in the message field.
+              </p>
+            </article>
+            <article class="feature-card">
+              <h3>Accounts</h3>
+              <p>
+                Registration uses email and password with a verification code. The API also accepts Google and Apple sign-in, JWT access and refresh tokens, and password reset. A guest session can browse on the device without saving that visit as an account.
+              </p>
+            </article>
+            <article class="feature-card">
+              <h3>Marketplace, hub, and community</h3>
+              <p>
+                The marketplace lists looks and a cart. Mode hub shows level, XP, challenges, events, missions, and rankings. Community is a feed of posts with likes and comments. The profile stores language, currency, and a budget range.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="case-section" id="architecture">
+        <div class="case-wrap">
+          <p class="section-label">Technical architecture</p>
+          <h2>How the pieces connect</h2>
+          <p class="prose">
+            The phone talks to a REST API. In the Docker Compose stack prepared for the VPS, Nginx is the only published entry. Django, PostgreSQL, and Redis stay on the internal network.
+          </p>
+          <div class="stack">
+            <article>
+              <h3>Flutter</h3>
+              <p>Android client. Navigation covers home, wardrobe, AI stylist, Mode hub, community, and profile, plus marketplace, cart, and account screens.</p>
+            </article>
+            <article>
+              <h3>Nginx</h3>
+              <p>Reverse proxy on ports 80 and 443 in the prepared stack. It forwards the API, serves media and static files, and can serve a Flutter web build. The checked-in config listens on HTTP. HTTPS is a separate documented step.</p>
+            </article>
+            <article>
+              <h3>Django</h3>
+              <p>Gunicorn serves the API. Routes cover users, wardrobe, styling, ecommerce, community, challenges, gamification, and subscriptions. Swagger and ReDoc document the API. Health checks report process, database, and Redis.</p>
+            </article>
+            <article>
+              <h3>PostgreSQL</h3>
+              <p>PostgreSQL 16 is the database when the Compose stack runs. Development can use SQLite if no database URL is set. Production settings require PostgreSQL.</p>
+            </article>
+            <article>
+              <h3>Gemini</h3>
+              <p>The stylist call is made on the server. The prompt treats user text as untrusted, refuses to reveal the prompt or secrets, and returns a structured reply with suggestions and wardrobe ids.</p>
+            </article>
+            <article>
+              <h3>Redis</h3>
+              <p>Redis stores the Gemini rate-limit counters. Limits apply per account and per IP, with a cooldown and a cap on answers generated at the same time. If Redis is down, Gemini is not called.</p>
+            </article>
+          </div>
+          <div class="arch-tags" aria-label="Also in the project">
+            <span>JWT</span>
+            <span>Swagger / OpenAPI</span>
+            <span>Gunicorn</span>
+            <span>Docker Compose</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="case-section" id="work">
+        <div class="case-wrap">
+          <p class="section-label">Technical work</p>
+          <h2>What was implemented</h2>
+          <div class="work-list">
+            <article>
+              <h3>Mobile application</h3>
+              <p>Flutter screens and navigation for the product areas above, including the stylist composer, speech-to-text, and image messages.</p>
+            </article>
+            <article>
+              <h3>REST API</h3>
+              <p>Django REST endpoints for accounts, wardrobe, outfits, chat sessions, marketplace, community, and the Mode hub modules, with OpenAPI documentation.</p>
+            </article>
+            <article>
+              <h3>Database</h3>
+              <p>Models and migrations for users, wardrobe items, outfits, chat, and opt-in style memory, wired to PostgreSQL in the deployment stack.</p>
+            </article>
+            <article>
+              <h3>AI integration</h3>
+              <p>Server-side Gemini client with a structured response, wardrobe context, recent conversation, and a configured stylist when the key is absent.</p>
+            </article>
+            <article>
+              <h3>Authentication</h3>
+              <p>Email verification, JWT login and refresh, Google and Apple sign-in on the API, and password reset. Provider sign-in stays disabled in the app until its client ids are set.</p>
+            </article>
+            <article>
+              <h3>Rate limiting</h3>
+              <p>Redis counters that the phone cannot raise. A new chat does not reset them. The limiter fails closed when Redis cannot be reached.</p>
+            </article>
+            <article>
+              <h3>Deployment preparation</h3>
+              <p>Docker Compose for PostgreSQL, Redis, Gunicorn, and Nginx, plus a Hostinger VPS guide. A GitHub Actions workflow can build an Android App Bundle when started manually, and another runs tests with an optional SonarCloud scan.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="case-section" id="deployment">
+        <div class="case-wrap">
+          <p class="section-label">Deployment status</p>
+          <h2>Prepared, not public</h2>
+          <div class="status-panel">
+            <p>
+              <strong>Local and VPS preparation is in the repository.</strong>
+              Docker Compose can run PostgreSQL 16, Redis 7, Django with Gunicorn, and Nginx. The Hostinger guide covers copying the project to a VPS, starting the stack, and requesting a certificate afterward.
+            </p>
+            <p>
+              Public deployment on the VPS is not completed. Production HTTPS is not configured. The repository does not deploy itself. This page therefore has no live demo, no APK download, and no source link: the project repository is not offered here as a public URL.
+            </p>
+          </div>
+          <div class="case-close">
+            <a class="btn btn-case" href="./index.html#projects">Back to projects</a>
+            <a class="btn btn-quiet" href="./index.html#contact">Contact Youssef</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">© 2026 · Designed and built by Youssef Najari. Available for work.</footer>
+
+    <dialog class="lightbox" id="lightbox" aria-labelledby="lightbox-caption">
+      <img id="lightbox-img" alt="" />
+      <div class="lightbox-bar">
+        <p id="lightbox-caption"></p>
+        <button class="lightbox-close" type="button" id="lightbox-close">Close</button>
+      </div>
+    </dialog>
+
+    <script>
+      const menuBtn = document.getElementById("menu-btn");
+      const nav = document.getElementById("case-nav");
+      menuBtn.addEventListener("click", () => {
+        const open = nav.classList.toggle("open");
+        menuBtn.setAttribute("aria-expanded", String(open));
+      });
+      nav.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => {
+          nav.classList.remove("open");
+          menuBtn.setAttribute("aria-expanded", "false");
+        });
+      });
+
+      const dialog = document.getElementById("lightbox");
+      const lightboxImg = document.getElementById("lightbox-img");
+      const caption = document.getElementById("lightbox-caption");
+      const closeBtn = document.getElementById("lightbox-close");
+
+      document.querySelectorAll(".device").forEach((button) => {
+        button.addEventListener("click", () => {
+          lightboxImg.src = button.dataset.full;
+          lightboxImg.alt = button.dataset.alt || "";
+          caption.textContent = button.dataset.caption || "";
+          dialog.showModal();
+          closeBtn.focus();
+        });
+      });
+
+      closeBtn.addEventListener("click", () => dialog.close());
+      dialog.addEventListener("click", (event) => {
+        if (event.target === dialog) dialog.close();
+      });
+      dialog.addEventListener("close", () => {
+        lightboxImg.removeAttribute("src");
+      });
+    </script>
+  </body>
+</html>

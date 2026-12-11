@@ -401,6 +401,35 @@ ul {
   font-weight: 900;
 }
 
+.case-preview {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.55rem;
+  margin-top: 0.85rem;
+}
+
+.case-preview img {
+  width: 100%;
+  height: 9.5rem;
+  object-fit: cover;
+  object-position: top center;
+  border-radius: 0.75rem;
+  background: #ece7f6;
+  box-shadow: 0 8px 18px rgba(10, 26, 63, 0.12);
+}
+
+.case-link {
+  display: inline-flex;
+  align-items: center;
+  margin-top: 0.9rem;
+  color: var(--blue);
+  font-weight: 900;
+}
+
+.case-link:hover {
+  text-decoration: underline;
+}
+
 .points + .tags {
   margin-top: 0.7rem;
 }

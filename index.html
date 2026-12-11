@@ -56,6 +56,7 @@
           <a href="#profile">Profile</a>
           <a href="#experience">Experience</a>
           <a href="#projects">Projects</a>
+          <a href="./dresser-ai.html">Dresser AI</a>
           <a href="#ai">AI</a>
           <a href="#education">Education</a>
           <a href="#contact">Contact</a>
@@ -231,15 +232,20 @@
             <div class="item">
               <h3>Dresser AI — Intelligent mobile app</h3>
               <span class="year">2026</span>
-              <p class="sub">Wardrobe management and personalized outfit recommendations</p>
+              <p class="sub">Wardrobe, Gemini stylist, marketplace, and a fashion hub</p>
+            </div>
+            <div class="case-preview">
+              <img src="./assets/dresser/dresser-home.jpg" width="540" height="1083" alt="Dresser AI home screen" />
+              <img src="./assets/dresser/dresser-ai-stylist.jpg" width="540" height="1087" alt="Dresser AI stylist chat" />
+              <img src="./assets/dresser/dresser-wardrobe.jpg" width="540" height="1082" alt="Dresser AI wardrobe" />
             </div>
             <ul class="points">
-              <li><strong>Mobile:</strong> Flutter / Dart; modern, responsive, and intuitive interface.</li>
-              <li><strong>Backend:</strong> Django + Django REST Framework; JWT authentication and authorization.</li>
-              <li><strong>Features:</strong> management of users, clothes, outfits, and sessions.</li>
-              <li><strong>AI:</strong> LLM integration for personalized outfit recommendations, with language detection, intent classification, and guardrails.</li>
-              <li><strong>Quality &amp; DevOps:</strong> Swagger/OpenAPI, Postman, SonarCloud, Git/GitHub, Docker, CI/CD; backend and mobile app deployed.</li>
+              <li><strong>Mobile:</strong> Flutter app for wardrobe, AI stylist, marketplace, community, and Mode hub.</li>
+              <li><strong>Backend:</strong> Django REST API, JWT, PostgreSQL, and Swagger.</li>
+              <li><strong>AI:</strong> Gemini on the server, with conversation history, optional style memory, and Redis rate limits. A configured stylist answers when Gemini is not set.</li>
+              <li><strong>Delivery:</strong> Docker Compose with Nginx, prepared for a Hostinger VPS. Public deployment and production HTTPS are not finished.</li>
             </ul>
+            <a class="case-link" href="./dresser-ai.html">Open the Dresser AI case study</a>
           </article>
 
           <article class="item">
@@ -270,7 +276,7 @@
           <ul class="ai-list">
             <li><strong>Conversational AI:</strong> LLM-based virtual coach with RAG and vector search over an exercise database (Fitness Coach).</li>
             <li><strong>Vision &amp; voice:</strong> posture analysis, speech-to-text, and audio synthesis.</li>
-            <li><strong>LLM integration:</strong> LLM in a mobile app, with guardrails and intent classification (Dresser AI).</li>
+            <li><strong>Fashion stylist:</strong> Gemini in Dresser AI, with server-side conversation history, optional style memory, and prompt guardrails. Redis limits how often the stylist can be called.</li>
             <li><strong>Prediction:</strong> prediction features (FootApp).</li>
           </ul>
         </section>
