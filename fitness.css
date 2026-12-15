@@ -1,0 +1,28 @@
+/* Fitness Coach case study. Layout comes from dresser.css; colors follow the app. */
+
+.case-page.fitness {
+  --ivory: #f3f6fb;
+  --paper: #ffffff;
+  --ink: #102033;
+  --muted: #546378;
+  --line: #d5e0ee;
+  --champagne: #8ee0c4;
+  --bronze: #0b8a68;
+  --charcoal: #071422;
+  --charcoal-2: #102033;
+}
+
+.case-page.fitness .case-hero {
+  background:
+    radial-gradient(32rem 18rem at 88% 0%, rgba(61, 220, 151, 0.18), transparent 62%),
+    var(--charcoal);
+}
+
+.case-page.fitness .case-kicker,
+.case-page.fitness .stack h3 {
+  color: #c8f6e6;
+}
+
+.case-page.fitness .case-chips span {
+  border-color: rgba(142, 224, 196, 0.5);
+}

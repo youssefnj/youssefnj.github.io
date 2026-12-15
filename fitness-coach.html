@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fitness Coach — Youssef Najari</title>
+    <meta
+      name="description"
+      content="Fitness Coach is a Flutter training app with a Django REST API, workout programs, progress tracking, a coach chat, and Stripe subscriptions. Built by Youssef Najari."
+    />
+    <meta name="author" content="Youssef Najari" />
+    <meta property="og:title" content="Fitness Coach — training, progress, and a coach in one app" />
+    <meta
+      property="og:description"
+      content="Flutter mobile app and Django API for workouts, exercise details, progress, and a text and voice coach."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="./assets/fitness/fitness-home.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,560&family=Lato:wght@400;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="./depth.css" />
+    <link rel="stylesheet" href="./dresser.css" />
+    <link rel="stylesheet" href="./fitness.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "Fitness Coach",
+        "applicationCategory": "HealthApplication",
+        "operatingSystem": "Android",
+        "description": "Mobile coaching app for workouts, progress, and an in-app coach, with a Django REST API and PostgreSQL.",
+        "author": { "@type": "Person", "name": "Youssef Najari" }
+      }
+    </script>
+  </head>
+  <body class="case-page fitness">
+    <a class="skip" href="#overview">Skip to content</a>
+
+    <header class="sitebar">
+      <div class="sitebar-inner">
+        <a class="site-brand" href="./index.html">
+          <span class="site-mark">YN</span>
+          Youssef Najari
+        </a>
+        <button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="case-nav">
+          Menu
+        </button>
+        <nav class="site-nav" id="case-nav" aria-label="Case study">
+          <a href="./index.html">Portfolio</a>
+          <a href="#overview">Overview</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#features">Features</a>
+          <a href="#architecture">Architecture</a>
+          <a href="#work">Work</a>
+          <a href="./index.html#contact">Contact</a>
+          <a href="./fitness-coach.html" aria-current="page">Fitness Coach</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="case-hero" aria-labelledby="fitness-title">
+        <div class="case-wrap case-hero-grid">
+          <div>
+            <p class="case-kicker">
+              <span aria-hidden="true"></span>
+              Experience · 2026 · Android
+            </p>
+            <h1 id="fitness-title">Fitness Coach</h1>
+            <p class="headline">A training day, with the next session already on the home screen.</p>
+            <p class="lede">
+              Fitness Coach is a mobile coaching app for planning workouts, following exercises, and watching progress over the week. A coach screen covers training, nutrition, and motivation. The client is Flutter. The API is Django.
+            </p>
+            <div class="case-chips" aria-label="Technologies">
+              <span>Flutter</span>
+              <span>Django REST</span>
+              <span>PostgreSQL</span>
+              <span>JWT</span>
+              <span>Stripe</span>
+              <span>Docker</span>
+            </div>
+            <p class="case-hero-note">
+              Docker Compose runs the API with PostgreSQL. This page has no public demo.
+            </p>
+          </div>
+          <div class="case-hero-visual">
+            <figure>
+              <button
+                class="device"
+                type="button"
+                aria-label="Enlarge the home screen"
+                data-full="./assets/fitness/fitness-home.jpg"
+                data-alt="Fitness Coach home screen with today's workout, the week, and a streak"
+                data-caption="Home"
+              >
+                <img
+                  src="./assets/fitness/fitness-home.jpg"
+                  width="720"
+                  height="1458"
+                  alt="Fitness Coach home screen with today's workout, the week, and a streak"
+                  fetchpriority="high"
+                />
+              </button>
+              <figcaption class="device-caption">Home — today's session, the week, and the streak</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="case-section" id="overview">
+        <div class="case-wrap overview-grid">
+          <div>
+            <p class="section-label">Project overview</p>
+            <h2>What it is</h2>
+            <div class="prose">
+              <p>
+                The app opens on the session for the day: duration, level, and a button to start. Under that, the week and a streak keep the habit visible. From there the user can open the exercise library, past workouts, progress charts, and a profile.
+              </p>
+              <p>
+                Onboarding stores level, goal, time, and equipment. The API uses that profile to create a program and assign it. The coach chat answers around training, nutrition, and motivation, and the phone can take a voice question.
+              </p>
+            </div>
+          </div>
+          <dl class="fact-list">
+            <div>
+              <dt>Product</dt>
+              <dd>Android coaching app</dd>
+            </div>
+            <div>
+              <dt>Client</dt>
+              <dd>Flutter / Dart</dd>
+            </div>
+            <div>
+              <dt>API</dt>
+              <dd>Django REST Framework</dd>
+            </div>
+            <div>
+              <dt>Data</dt>
+              <dd>PostgreSQL in Docker</dd>
+            </div>
+            <div>
+              <dt>Coach</dt>
+              <dd>Text and voice in the app</dd>
+            </div>
+            <div>
+              <dt>Languages</dt>
+              <dd>Seven, including Arabic</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="case-section" id="gallery">
+        <div class="case-wrap">
+          <p class="section-label">Application gallery</p>
+          <h2>The interface</h2>
+          <p class="prose">Screens from the Android app. Select a phone to open it larger.</p>
+          <div class="gallery-grid">
+            <figure class="shot">
+              <button class="device" type="button" aria-label="Enlarge the coach screen" data-full="./assets/fitness/fitness-ai-coach.jpg" data-alt="Coach chat with training, nutrition, and motivation prompts" data-caption="Coach">
+                <img src="./assets/fitness/fitness-ai-coach.jpg" width="720" height="1459" alt="Coach chat with training, nutrition, and motivation prompts" loading="lazy" />
+              </button>
+              <figcaption>
+                <strong>Coach</strong>
+                <span>Training, nutrition, and motivation prompts</span>
+              </figcaption>
+            </figure>
+            <figure class="shot">
+              <button class="device" type="button" aria-label="Enlarge the workouts screen" data-full="./assets/fitness/fitness-workouts.jpg" data-alt="Workout list with duration, calories, and session status" data-caption="Workouts">
+                <img src="./assets/fitness/fitness-workouts.jpg" width="720" height="1431" alt="Workout list with duration, calories, and session status" loading="lazy" />
+              </button>
+              <figcaption>
+                <strong>Workouts</strong>
+                <span>This week's sessions, time, and calories</span>
+              </figcaption>
+            </figure>
+            <figure class="shot">
+              <button class="device" type="button" aria-label="Enlarge the exercise library" data-full="./assets/fitness/fitness-exercises.jpg" data-alt="Exercise library with search and filters for muscle, level, and equipment" data-caption="Exercises">
+                <img src="./assets/fitness/fitness-exercises.jpg" width="720" height="1450" alt="Exercise library with search and filters for muscle, level, and equipment" loading="lazy" />
+              </button>
+              <figcaption>
+                <strong>Exercises</strong>
+                <span>Search, filters, sets, and reps</span>
+              </figcaption>
+            </figure>
+            <figure class="shot">
+              <button class="device" type="button" aria-label="Enlarge the exercise detail" data-full="./assets/fitness/fitness-exercise-detail.jpg" data-alt="Squat exercise detail with muscle, level, equipment, and duration" data-caption="Exercise detail">
+                <img src="./assets/fitness/fitness-exercise-detail.jpg" width="720" height="1461" alt="Squat exercise detail with muscle, level, equipment, and duration" loading="lazy" />
+              </button>
+              <figcaption>
+                <strong>Exercise detail</strong>
+                <span>Muscle, level, equipment, and duration</span>
+              </figcaption>
+            </figure>
+            <figure class="shot">
+              <button class="device" type="button" aria-label="Enlarge the progress screen" data-full="./assets/fitness/fitness-progress.jpg" data-alt="Progress screen with a calendar, daily challenge, and session chart" data-caption="Progress">
+                <img src="./assets/fitness/fitness-progress.jpg" width="720" height="1451" alt="Progress screen with a calendar, daily challenge, and session chart" loading="lazy" />
+              </button>
+              <figcaption>
+                <strong>Progress</strong>
+                <span>Calendar, sessions, duration, and calories</span>
+              </figcaption>
+            </figure>
+            <figure class="shot">
+              <button class="device" type="button" aria-label="Enlarge the profile screen" data-full="./assets/fitness/fitness-profile.jpg" data-alt="Profile with training totals, goals, and settings" data-caption="Profile">
+                <img src="./assets/fitness/fitness-profile.jpg" width="720" height="1440" alt="Profile with training totals, goals, and settings" loading="lazy" />
+              </button>
+              <figcaption>
+                <strong>Profile</strong>
+                <span>Totals, goals, and settings</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="case-section" id="features">
+        <div class="case-wrap">
+          <p class="section-label">Key features</p>
+          <h2>What the application does</h2>
+          <div class="feature-grid">
+            <article class="feature-card">
+              <h3>Home and workouts</h3>
+              <p>The home screen shows the session of the day, the current week, and a streak. The workout list keeps duration, calories, and whether a session was finished.</p>
+            </article>
+            <article class="feature-card">
+              <h3>Exercise library</h3>
+              <p>Exercises can be searched and filtered by muscle, level, and equipment. A detail sheet shows sets, reps, and duration before the user starts.</p>
+            </article>
+            <article class="feature-card">
+              <h3>Programs from onboarding</h3>
+              <p>After onboarding, the API creates a program from level, goal, weekly time, and equipment, then assigns it with a start and end date.</p>
+            </article>
+            <article class="feature-card">
+              <h3>Coach chat</h3>
+              <p>The coach screen offers training, nutrition, and motivation. The API answers from the message. The phone can transcribe speech and record audio in that chat.</p>
+            </article>
+            <article class="feature-card">
+              <h3>Progress</h3>
+              <p>A calendar and charts follow sessions, duration, and calories, with a daily calorie target on the progress screen.</p>
+            </article>
+            <article class="feature-card">
+              <h3>Accounts and premium</h3>
+              <p>Registration, JWT login and refresh, email codes, password reset, and Google sign-in. Stripe payment intents and a webhook handle premium subscriptions.</p>
+            </article>
+            <article class="feature-card">
+              <h3>Nutrition API</h3>
+              <p>The backend stores meals, nutrition plans, and meal logs next to the training data.</p>
+            </article>
+            <article class="feature-card">
+              <h3>Languages</h3>
+              <p>The interface is localized in English, French, Spanish, German, Portuguese, Italian, and Arabic.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="case-section" id="architecture">
+        <div class="case-wrap">
+          <p class="section-label">Technical architecture</p>
+          <h2>How the pieces connect</h2>
+          <p class="prose">
+            The Flutter app calls a Django REST API. Docker Compose starts PostgreSQL and the API container. Swagger is generated from the API schema.
+          </p>
+          <div class="stack">
+            <article>
+              <h3>Flutter</h3>
+              <p>Feature-based client using Provider, GetIt, and Dio. Screens cover home, workouts, exercises, the coach, progress, and profile.</p>
+            </article>
+            <article>
+              <h3>Django</h3>
+              <p>REST modules for users, onboarding, exercises, workouts, progress, nutrition, the coach, and payments. JWT access and refresh tokens.</p>
+            </article>
+            <article>
+              <h3>PostgreSQL</h3>
+              <p>PostgreSQL 16 in Docker Compose. The settings can use SQLite when that flag is turned on.</p>
+            </article>
+            <article>
+              <h3>Coach and programs</h3>
+              <p>Program generation and chat run on the server from the user's profile and message. Voice capture stays on the phone.</p>
+            </article>
+            <article>
+              <h3>Stripe</h3>
+              <p>The app uses the Stripe Flutter SDK. The API creates a payment intent, confirms it, and receives the webhook.</p>
+            </article>
+          </div>
+          <div class="arch-tags" aria-label="Also in the project">
+            <span>JWT</span>
+            <span>Swagger / OpenAPI</span>
+            <span>Google Sign-In</span>
+            <span>Docker Compose</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="case-section" id="work">
+        <div class="case-wrap">
+          <p class="section-label">Technical work</p>
+          <h2>What was implemented</h2>
+          <div class="work-list">
+            <article>
+              <h3>Mobile application</h3>
+              <p>Flutter screens and navigation for the product areas above, including localized copy and the coach composer with speech recognition and audio recording.</p>
+            </article>
+            <article>
+              <h3>REST API</h3>
+              <p>Django REST endpoints for accounts, onboarding, exercises, programs, sessions, nutrition, chat, and payments, with OpenAPI documentation.</p>
+            </article>
+            <article>
+              <h3>Database</h3>
+              <p>PostgreSQL for users, programs, workouts, sessions, meals, and payments, wired through Docker Compose.</p>
+            </article>
+            <article>
+              <h3>Coach and programs</h3>
+              <p>Server-side program creation from onboarding, and a coach reply path for training, nutrition, and motivation messages.</p>
+            </article>
+            <article>
+              <h3>Payments</h3>
+              <p>Stripe payment intents, confirmation, history, and a webhook for premium subscriptions.</p>
+            </article>
+          </div>
+          <div class="case-close">
+            <a class="btn btn-case" href="./index.html#experience">Back to experience</a>
+            <a class="btn btn-quiet" href="./index.html#contact">Contact Youssef</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">© 2026 · Designed and built by Youssef Najari. Available for work.</footer>
+
+    <dialog class="lightbox" id="lightbox" aria-labelledby="lightbox-caption">
+      <img id="lightbox-img" alt="" />
+      <div class="lightbox-bar">
+        <p id="lightbox-caption"></p>
+        <button class="lightbox-close" type="button" id="lightbox-close">Close</button>
+      </div>
+    </dialog>
+
+    <script>
+      const menuBtn = document.getElementById("menu-btn");
+      const nav = document.getElementById("case-nav");
+      menuBtn.addEventListener("click", () => {
+        const open = nav.classList.toggle("open");
+        menuBtn.setAttribute("aria-expanded", String(open));
+      });
+      nav.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => {
+          nav.classList.remove("open");
+          menuBtn.setAttribute("aria-expanded", "false");
+        });
+      });
+
+      const dialog = document.getElementById("lightbox");
+      const lightboxImg = document.getElementById("lightbox-img");
+      const caption = document.getElementById("lightbox-caption");
+      const closeBtn = document.getElementById("lightbox-close");
+
+      document.querySelectorAll(".device").forEach((button) => {
+        button.addEventListener("click", () => {
+          lightboxImg.src = button.dataset.full;
+          lightboxImg.alt = button.dataset.alt || "";
+          caption.textContent = button.dataset.caption || "";
+          dialog.showModal();
+          closeBtn.focus();
+        });
+      });
+
+      closeBtn.addEventListener("click", () => dialog.close());
+      dialog.addEventListener("click", (event) => {
+        if (event.target === dialog) dialog.close();
+      });
+      dialog.addEventListener("close", () => {
+        lightboxImg.removeAttribute("src");
+      });
+    </script>
+  </body>
+</html>
