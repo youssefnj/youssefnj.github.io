@@ -384,6 +384,10 @@ ul {
   border-radius: 0.4rem;
 }
 
+.card:last-child {
+  margin-bottom: 0;
+}
+
 .card .item + .item {
   margin-top: 0;
 }
