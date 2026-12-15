@@ -105,7 +105,7 @@ export const copy = {
     {
       role: "Web Developer",
       org: "E-commerce platform",
-      year: "2025",
+      year: "2023",
       points: [
         "Built an e-commerce platform with PHP and MySQL.",
         "Managed products, users, orders, and payments.",
@@ -153,7 +153,7 @@ export const copy = {
     {
       featured: false,
       title: "My Fit App",
-      year: "2025",
+      year: "2024",
       kind: "Android app",
       summary:
         "Nutrition tracker with metabolism calculation, goals, and user data.",
